@@ -1,0 +1,185 @@
+[
+  {
+    "orderNumber": "ORD-2024-12345",
+    "customerEmail": "john.doe@email.com",
+    "orderDate": "2024-01-10T14:30:00Z",
+    "status": "shipped",
+    "trackingNumber": "1Z999AA10123456784",
+    "carrier": "UPS",
+    "estimatedDelivery": "2024-01-15",
+    "items": [
+      {
+        "partNumber": "PS11752778",
+        "name": "Ice Maker Assembly",
+        "quantity": 1,
+        "price": 89.99
+      }
+    ],
+    "subtotal": 89.99,
+    "shipping": 9.99,
+    "tax": 7.20,
+    "total": 107.18
+  },
+  {
+    "orderNumber": "ORD-2024-12346",
+    "customerEmail": "jane.smith@email.com",
+    "orderDate": "2024-01-12T10:15:00Z",
+    "status": "processing",
+    "trackingNumber": null,
+    "carrier": null,
+    "estimatedDelivery": "2024-01-18",
+    "items": [
+      {
+        "partNumber": "PS11747979",
+        "name": "Water Filter",
+        "quantity": 2,
+        "price": 49.99
+      }
+    ],
+    "subtotal": 99.98,
+    "shipping": 9.99,
+    "tax": 8.00,
+    "total": 117.97
+  },
+  {
+    "orderNumber": "ORD-2024-12347",
+    "customerEmail": "bob.johnson@email.com",
+    "orderDate": "2024-01-08T16:45:00Z",
+    "status": "delivered",
+    "trackingNumber": "1Z999AA10123456785",
+    "carrier": "UPS",
+    "estimatedDelivery": "2024-01-12",
+    "deliveredDate": "2024-01-12T14:20:00Z",
+    "items": [
+      {
+        "partNumber": "PS11722152",
+        "name": "Upper Dishrack Assembly",
+        "quantity": 1,
+        "price": 129.99
+      },
+      {
+        "partNumber": "PS11739322",
+        "name": "Spray Arm Assembly",
+        "quantity": 1,
+        "price": 39.99
+      }
+    ],
+    "subtotal": 169.98,
+    "shipping": 12.99,
+    "tax": 13.60,
+    "total": 196.57
+  },
+  {
+    "orderNumber": "ORD-2024-12348",
+    "customerEmail": "alice.williams@email.com",
+    "orderDate": "2024-01-13T09:00:00Z",
+    "status": "shipped",
+    "trackingNumber": "1Z999AA10123456786",
+    "carrier": "FedEx",
+    "estimatedDelivery": "2024-01-16",
+    "items": [
+      {
+        "partNumber": "PS11755825",
+        "name": "Door Gasket",
+        "quantity": 1,
+        "price": 79.99
+      }
+    ],
+    "subtotal": 79.99,
+    "shipping": 9.99,
+    "tax": 6.40,
+    "total": 96.38
+  },
+  {
+    "orderNumber": "ORD-2024-12349",
+    "customerEmail": "charlie.brown@email.com",
+    "orderDate": "2024-01-11T13:20:00Z",
+    "status": "processing",
+    "trackingNumber": null,
+    "carrier": null,
+    "estimatedDelivery": "2024-01-17",
+    "items": [
+      {
+        "partNumber": "PS11757804",
+        "name": "Door Latch Assembly",
+        "quantity": 1,
+        "price": 89.99
+      }
+    ],
+    "subtotal": 89.99,
+    "shipping": 9.99,
+    "tax": 7.20,
+    "total": 107.18
+  },
+  {
+    "orderNumber": "ORD-2024-12350",
+    "customerEmail": "diana.prince@email.com",
+    "orderDate": "2024-01-09T11:30:00Z",
+    "status": "delivered",
+    "trackingNumber": "1Z999AA10123456787",
+    "carrier": "USPS",
+    "estimatedDelivery": "2024-01-13",
+    "deliveredDate": "2024-01-13T10:15:00Z",
+    "items": [
+      {
+        "partNumber": "PS2180284",
+        "name": "Defrost Thermostat",
+        "quantity": 1,
+        "price": 24.99
+      },
+      {
+        "partNumber": "PS4454505",
+        "name": "Evaporator Fan Motor",
+        "quantity": 1,
+        "price": 119.99
+      }
+    ],
+    "subtotal": 144.98,
+    "shipping": 12.99,
+    "tax": 11.60,
+    "total": 169.57
+  },
+  {
+    "orderNumber": "ORD-2024-12351",
+    "customerEmail": "edward.norton@email.com",
+    "orderDate": "2024-01-14T08:45:00Z",
+    "status": "processing",
+    "trackingNumber": null,
+    "carrier": null,
+    "estimatedDelivery": "2024-01-19",
+    "items": [
+      {
+        "partNumber": "PS11770521",
+        "name": "Water Inlet Valve",
+        "quantity": 1,
+        "price": 64.99
+      }
+    ],
+    "subtotal": 64.99,
+    "shipping": 9.99,
+    "tax": 5.20,
+    "total": 80.18
+  },
+  {
+    "orderNumber": "ORD-2024-12352",
+    "customerEmail": "fiona.gallagher@email.com",
+    "orderDate": "2024-01-07T15:10:00Z",
+    "status": "delivered",
+    "trackingNumber": "1Z999AA10123456788",
+    "carrier": "UPS",
+    "estimatedDelivery": "2024-01-11",
+    "deliveredDate": "2024-01-11T16:30:00Z",
+    "items": [
+      {
+        "partNumber": "PS11753246",
+        "name": "Circulation Pump",
+        "quantity": 1,
+        "price": 179.99
+      }
+    ],
+    "subtotal": 179.99,
+    "shipping": 12.99,
+    "tax": 14.40,
+    "total": 207.38
+  }
+]

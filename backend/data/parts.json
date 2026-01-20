@@ -1,0 +1,711 @@
+[
+  {
+    "partNumber": "PS11752778",
+    "name": "Ice Maker Assembly",
+    "appliance": "refrigerator",
+    "brand": "Whirlpool",
+    "compatibleModels": [
+      "WRS325SDHZ",
+      "WRF535SWHZ",
+      "WRF555SDFZ",
+      "WRS571CIHZ",
+      "WRS588FIHZ"
+    ],
+    "price": 89.99,
+    "inStock": true,
+    "description": "Complete ice maker assembly for Whirlpool refrigerators. Includes mounting bracket and wire harness.",
+    "category": "ice maker",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "30-45 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Flat-head screwdriver"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11747979",
+    "name": "Water Filter",
+    "appliance": "refrigerator",
+    "brand": "Whirlpool",
+    "compatibleModels": [
+      "WRS325SDHZ",
+      "WRF535SWHZ",
+      "WRT318FZDW",
+      "WRS588FIHZ",
+      "WRX735SDHZ"
+    ],
+    "price": 49.99,
+    "inStock": true,
+    "description": "Replacement water filter reduces contaminants including lead, chlorine, and cysts. NSF certified.",
+    "category": "water filter",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "5 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11755825",
+    "name": "Door Gasket",
+    "appliance": "refrigerator",
+    "brand": "GE",
+    "compatibleModels": [
+      "GSS25GSHSS",
+      "GSS25IEMWW",
+      "PSS28KSHSS",
+      "GSS25GYPFS",
+      "PSS28KYNFS"
+    ],
+    "price": 79.99,
+    "inStock": true,
+    "description": "Magnetic door gasket creates an airtight seal to maintain proper temperature and energy efficiency.",
+    "category": "door seal",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "45-60 minutes",
+    "toolsRequired": [
+      "Hex wrench",
+      "Putty knife"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11722152",
+    "name": "Upper Dishrack Assembly",
+    "appliance": "dishwasher",
+    "brand": "Whirlpool",
+    "compatibleModels": [
+      "WDT780SAEM1",
+      "WDF520PADM",
+      "WDT730PAHZ",
+      "WDF540PADM",
+      "WDT750SAKZ"
+    ],
+    "price": 129.99,
+    "inStock": true,
+    "description": "Complete upper rack assembly with rollers and adjustable tines for flexible loading.",
+    "category": "rack",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "10 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11755825",
+    "name": "Spray Arm Assembly",
+    "appliance": "dishwasher",
+    "brand": "Bosch",
+    "compatibleModels": [
+      "SHE3AR75UC",
+      "SHX3AR75UC",
+      "SHE43C05UC",
+      "SHE3AR72UC",
+      "SHX3AR72UC"
+    ],
+    "price": 39.99,
+    "inStock": true,
+    "description": "Lower spray arm distributes water throughout the dishwasher during wash cycle.",
+    "category": "spray arm",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "15 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11757804",
+    "name": "Door Latch Assembly",
+    "appliance": "dishwasher",
+    "brand": "KitchenAid",
+    "compatibleModels": [
+      "KDFE104HPS",
+      "KDTE334GPS",
+      "KDTM354ESS",
+      "KDFE104DSS",
+      "KDTE204GPS"
+    ],
+    "price": 89.99,
+    "inStock": true,
+    "description": "Door latch and strike assembly ensures proper door closure and operation.",
+    "category": "door latch",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "30 minutes",
+    "toolsRequired": [
+      "Torx screwdriver",
+      "Phillips screwdriver"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS2180284",
+    "name": "Defrost Thermostat",
+    "appliance": "refrigerator",
+    "brand": "Frigidaire",
+    "compatibleModels": [
+      "FFHS2622MS",
+      "FFSS2615TS",
+      "FGHB2868TF",
+      "FFTR1814TW",
+      "FFSS2615TP"
+    ],
+    "price": 24.99,
+    "inStock": true,
+    "description": "Defrost thermostat monitors evaporator temperature and controls defrost cycle timing.",
+    "category": "thermostat",
+    "installationDifficulty": "Difficult",
+    "estimatedTime": "60-90 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Nut driver",
+      "Multimeter"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS4454505",
+    "name": "Evaporator Fan Motor",
+    "appliance": "refrigerator",
+    "brand": "Whirlpool",
+    "compatibleModels": [
+      "WRS325SDHZ",
+      "WRF535SWHZ",
+      "WRT318FZDW",
+      "WRS571CIHZ",
+      "WRF555SDFZ"
+    ],
+    "price": 119.99,
+    "inStock": true,
+    "description": "Circulates cold air throughout the refrigerator and freezer compartments.",
+    "category": "fan motor",
+    "installationDifficulty": "Difficult",
+    "estimatedTime": "90-120 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Nut driver",
+      "Pliers"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11770521",
+    "name": "Water Inlet Valve",
+    "appliance": "refrigerator",
+    "brand": "Samsung",
+    "compatibleModels": [
+      "RF28R7351SR",
+      "RF23M8070SR",
+      "RF28R7201SR",
+      "RF23M8090SG",
+      "RF28R6201SR"
+    ],
+    "price": 64.99,
+    "inStock": true,
+    "description": "Controls water flow to ice maker and water dispenser. Includes mounting hardware.",
+    "category": "water inlet valve",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "45 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Adjustable wrench"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11752594",
+    "name": "Crisper Drawer",
+    "appliance": "refrigerator",
+    "brand": "LG",
+    "compatibleModels": [
+      "LFXS26973S",
+      "LFXS28968S",
+      "LMXS28626S",
+      "LFXS30796S",
+      "LMXS30776S"
+    ],
+    "price": 54.99,
+    "inStock": true,
+    "description": "Clear crisper drawer for storing fruits and vegetables. Includes humidity control.",
+    "category": "drawer",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "5 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11749923",
+    "name": "LED Light Bulb",
+    "appliance": "refrigerator",
+    "brand": "GE",
+    "compatibleModels": [
+      "GFE28GMKES",
+      "GNE27JSMSS",
+      "GYE22KMKES",
+      "PFE28KMKES",
+      "PYE22KMKES"
+    ],
+    "price": 19.99,
+    "inStock": true,
+    "description": "Energy-efficient LED replacement bulb for refrigerator interior lighting.",
+    "category": "light bulb",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "2 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11745302",
+    "name": "Door Handle",
+    "appliance": "refrigerator",
+    "brand": "Whirlpool",
+    "compatibleModels": [
+      "WRS325SDHZ",
+      "WRF535SWHZ",
+      "WRT318FZDW",
+      "WRS588FIHZ",
+      "WRX735SDHZ"
+    ],
+    "price": 44.99,
+    "inStock": true,
+    "description": "Stainless steel refrigerator door handle. Includes mounting screws.",
+    "category": "handle",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "15 minutes",
+    "toolsRequired": [
+      "Hex wrench"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11756789",
+    "name": "Condenser Fan Motor",
+    "appliance": "refrigerator",
+    "brand": "Frigidaire",
+    "compatibleModels": [
+      "FFHS2622MS",
+      "FFSS2615TS",
+      "FGHB2868TF",
+      "FFTR1814TW",
+      "FFSS2615TP"
+    ],
+    "price": 94.99,
+    "inStock": true,
+    "description": "Cools the compressor and condenser coils. Essential for proper refrigeration.",
+    "category": "fan motor",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "60 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Nut driver"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11748232",
+    "name": "Temperature Control Thermostat",
+    "appliance": "refrigerator",
+    "brand": "GE",
+    "compatibleModels": [
+      "GSS25GSHSS",
+      "GSS25IEMWW",
+      "PSS28KSHSS",
+      "GSS25GYPFS",
+      "PSS28KYNFS"
+    ],
+    "price": 39.99,
+    "inStock": true,
+    "description": "Controls refrigerator temperature. Includes mounting bracket and knob.",
+    "category": "thermostat",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "30 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Flat-head screwdriver"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11750145",
+    "name": "Freezer Door Shelf",
+    "appliance": "refrigerator",
+    "brand": "Samsung",
+    "compatibleModels": [
+      "RF28R7351SR",
+      "RF23M8070SR",
+      "RF28R7201SR",
+      "RF23M8090SG",
+      "RF28R6201SR"
+    ],
+    "price": 34.99,
+    "inStock": true,
+    "description": "Clear plastic door shelf for freezer. Holds bottles and small items.",
+    "category": "shelf",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "5 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11742568",
+    "name": "Lower Dishrack Assembly",
+    "appliance": "dishwasher",
+    "brand": "Whirlpool",
+    "compatibleModels": [
+      "WDT780SAEM1",
+      "WDF520PADM",
+      "WDT730PAHZ",
+      "WDF540PADM",
+      "WDT750SAKZ"
+    ],
+    "price": 149.99,
+    "inStock": true,
+    "description": "Complete lower rack assembly with wheels and tine rows for plates and cookware.",
+    "category": "rack",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "10 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11753246",
+    "name": "Circulation Pump",
+    "appliance": "dishwasher",
+    "brand": "Bosch",
+    "compatibleModels": [
+      "SHE3AR75UC",
+      "SHX3AR75UC",
+      "SHE43C05UC",
+      "SHE3AR72UC",
+      "SHX3AR72UC"
+    ],
+    "price": 179.99,
+    "inStock": true,
+    "description": "Main circulation pump forces water through spray arms during wash cycle.",
+    "category": "pump",
+    "installationDifficulty": "Difficult",
+    "estimatedTime": "90 minutes",
+    "toolsRequired": [
+      "Torx screwdriver",
+      "Phillips screwdriver",
+      "Pliers"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11744891",
+    "name": "Heating Element",
+    "appliance": "dishwasher",
+    "brand": "KitchenAid",
+    "compatibleModels": [
+      "KDFE104HPS",
+      "KDTE334GPS",
+      "KDTM354ESS",
+      "KDFE104DSS",
+      "KDTE204GPS"
+    ],
+    "price": 69.99,
+    "inStock": true,
+    "description": "Heats water during wash cycle and aids in drying. 1200 watt element.",
+    "category": "heating element",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "45 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Nut driver"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11758923",
+    "name": "Detergent Dispenser",
+    "appliance": "dishwasher",
+    "brand": "GE",
+    "compatibleModels": [
+      "GDT695SSJSS",
+      "GDF630PSMSS",
+      "GDT665SSNSS",
+      "GDF510PSMSS",
+      "GDT695SMJES"
+    ],
+    "price": 54.99,
+    "inStock": true,
+    "description": "Automatic detergent and rinse aid dispenser. Includes mounting hardware.",
+    "category": "dispenser",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "30 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Torx screwdriver"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11741205",
+    "name": "Door Seal Gasket",
+    "appliance": "dishwasher",
+    "brand": "Whirlpool",
+    "compatibleModels": [
+      "WDT780SAEM1",
+      "WDF520PADM",
+      "WDT730PAHZ",
+      "WDF540PADM",
+      "WDT750SAKZ"
+    ],
+    "price": 29.99,
+    "inStock": true,
+    "description": "Rubber door gasket prevents water leaks during operation.",
+    "category": "seal",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "20 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11746734",
+    "name": "Upper Spray Arm",
+    "appliance": "dishwasher",
+    "brand": "Bosch",
+    "compatibleModels": [
+      "SHE3AR75UC",
+      "SHX3AR75UC",
+      "SHE43C05UC",
+      "SHE3AR72UC",
+      "SHX3AR72UC"
+    ],
+    "price": 44.99,
+    "inStock": true,
+    "description": "Upper spray arm distributes water to top rack dishes.",
+    "category": "spray arm",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "10 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11759812",
+    "name": "Drain Pump",
+    "appliance": "dishwasher",
+    "brand": "KitchenAid",
+    "compatibleModels": [
+      "KDFE104HPS",
+      "KDTE334GPS",
+      "KDTM354ESS",
+      "KDFE104DSS",
+      "KDTE204GPS"
+    ],
+    "price": 89.99,
+    "inStock": true,
+    "description": "Removes water from dishwasher tub at end of cycle.",
+    "category": "pump",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "60 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Pliers"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11743567",
+    "name": "Control Board",
+    "appliance": "dishwasher",
+    "brand": "GE",
+    "compatibleModels": [
+      "GDT695SSJSS",
+      "GDF630PSMSS",
+      "GDT665SSNSS",
+      "GDF510PSMSS",
+      "GDT695SMJES"
+    ],
+    "price": 249.99,
+    "inStock": true,
+    "description": "Main electronic control board manages all dishwasher functions.",
+    "category": "control board",
+    "installationDifficulty": "Difficult",
+    "estimatedTime": "60 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Torx screwdriver"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11754398",
+    "name": "Silverware Basket",
+    "appliance": "dishwasher",
+    "brand": "Whirlpool",
+    "compatibleModels": [
+      "WDT780SAEM1",
+      "WDF520PADM",
+      "WDT730PAHZ",
+      "WDF540PADM",
+      "WDT750SAKZ"
+    ],
+    "price": 24.99,
+    "inStock": true,
+    "description": "Removable silverware basket with divided sections.",
+    "category": "basket",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "1 minute",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11747856",
+    "name": "Water Inlet Valve",
+    "appliance": "dishwasher",
+    "brand": "Bosch",
+    "compatibleModels": [
+      "SHE3AR75UC",
+      "SHX3AR75UC",
+      "SHE43C05UC",
+      "SHE3AR72UC",
+      "SHX3AR72UC"
+    ],
+    "price": 74.99,
+    "inStock": true,
+    "description": "Controls water flow into dishwasher. Includes mounting bracket.",
+    "category": "water inlet valve",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "45 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Adjustable wrench"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11751234",
+    "name": "Float Switch",
+    "appliance": "dishwasher",
+    "brand": "KitchenAid",
+    "compatibleModels": [
+      "KDFE104HPS",
+      "KDTE334GPS",
+      "KDTM354ESS",
+      "KDFE104DSS",
+      "KDTE204GPS"
+    ],
+    "price": 34.99,
+    "inStock": true,
+    "description": "Prevents overfilling by monitoring water level in tub.",
+    "category": "float switch",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "20 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11760145",
+    "name": "Rack Roller",
+    "appliance": "dishwasher",
+    "brand": "GE",
+    "compatibleModels": [
+      "GDT695SSJSS",
+      "GDF630PSMSS",
+      "GDT665SSNSS",
+      "GDF510PSMSS",
+      "GDT695SMJES"
+    ],
+    "price": 14.99,
+    "inStock": true,
+    "description": "Replacement wheel for dishwasher rack. Sold individually.",
+    "category": "roller",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "5 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11745678",
+    "name": "Door Spring",
+    "appliance": "dishwasher",
+    "brand": "Whirlpool",
+    "compatibleModels": [
+      "WDT780SAEM1",
+      "WDF520PADM",
+      "WDT730PAHZ",
+      "WDF540PADM",
+      "WDT750SAKZ"
+    ],
+    "price": 19.99,
+    "inStock": true,
+    "description": "Door counterbalance spring. Sold as a pair.",
+    "category": "spring",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "30 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Pliers"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11752901",
+    "name": "Rinse Aid Dispenser Cap",
+    "appliance": "dishwasher",
+    "brand": "Bosch",
+    "compatibleModels": [
+      "SHE3AR75UC",
+      "SHX3AR75UC",
+      "SHE43C05UC",
+      "SHE3AR72UC",
+      "SHX3AR72UC"
+    ],
+    "price": 9.99,
+    "inStock": true,
+    "description": "Replacement cap for rinse aid dispenser.",
+    "category": "dispenser",
+    "installationDifficulty": "Easy",
+    "estimatedTime": "2 minutes",
+    "toolsRequired": [],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11748567",
+    "name": "Chopper Blade",
+    "appliance": "dishwasher",
+    "brand": "KitchenAid",
+    "compatibleModels": [
+      "KDFE104HPS",
+      "KDTE334GPS",
+      "KDTM354ESS",
+      "KDFE104DSS",
+      "KDTE204GPS"
+    ],
+    "price": 29.99,
+    "inStock": true,
+    "description": "Chops food particles before draining. Includes mounting hardware.",
+    "category": "chopper",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "40 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Torx screwdriver"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  },
+  {
+    "partNumber": "PS11756234",
+    "name": "Vent and Fan Assembly",
+    "appliance": "dishwasher",
+    "brand": "GE",
+    "compatibleModels": [
+      "GDT695SSJSS",
+      "GDF630PSMSS",
+      "GDT665SSNSS",
+      "GDF510PSMSS",
+      "GDT695SMJES"
+    ],
+    "price": 64.99,
+    "inStock": true,
+    "description": "Drying fan and vent assembly improves drying performance.",
+    "category": "vent",
+    "installationDifficulty": "Moderate",
+    "estimatedTime": "45 minutes",
+    "toolsRequired": [
+      "Phillips screwdriver",
+      "Torx screwdriver"
+    ],
+    "imageUrl": "/images/parts/placeholder.jpg"
+  }
+]

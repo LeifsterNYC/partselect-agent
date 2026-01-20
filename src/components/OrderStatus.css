@@ -1,0 +1,271 @@
+.order-status-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  max-width: 100%;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+.order-number-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.order-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.order-number {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.order-number {
+  font-size: 16px;
+  font-weight: 700;
+  color: #222;
+}
+
+.status-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-badge.status-processing {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.status-badge.status-shipped {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.status-badge.status-delivered {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-icon {
+  font-size: 16px;
+}
+
+.order-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.detail-label {
+  color: #666;
+  font-weight: 500;
+}
+
+.detail-value {
+  color: #222;
+  font-weight: 600;
+}
+
+.tracking-number {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+}
+
+.carrier {
+  font-family: inherit;
+  color: #666;
+  font-weight: 400;
+}
+
+.delivered {
+  color: #2e7d32;
+}
+
+.order-items {
+  background: #f9f9f9;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.items-header {
+  font-size: 11px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.order-item {
+  background: white;
+  border-radius: 4px;
+  padding: 8px;
+  margin-bottom: 6px;
+}
+
+.order-item:last-child {
+  margin-bottom: 0;
+}
+
+.item-with-image {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.item-image {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #f5f5f5;
+  flex-shrink: 0;
+}
+
+.item-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.item-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #222;
+}
+
+.item-part-number {
+  font-size: 11px;
+  color: #666;
+}
+
+.item-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.item-quantity {
+  color: #666;
+}
+
+.item-price {
+  font-weight: 600;
+  color: #222;
+}
+
+.order-total {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 10px;
+  margin-bottom: 12px;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #666;
+}
+
+.total-row:last-child {
+  margin-bottom: 0;
+}
+
+.total-final {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222;
+  padding-top: 6px;
+  border-top: 1px solid #e0e0e0;
+  margin-top: 6px;
+}
+
+.order-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-track {
+  width: 100%;
+  padding: 12px 20px;
+  background: #337778;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-track:hover {
+  background: #2a6263;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(51, 119, 120, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .order-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

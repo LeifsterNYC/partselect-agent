@@ -1,0 +1,154 @@
+[
+  {
+    "appliance": "refrigerator",
+    "issue": "ice maker not working",
+    "symptoms": ["no ice production", "ice maker stopped making ice", "ice maker not dispensing"],
+    "possibleCauses": [
+      {
+        "cause": "water supply issue",
+        "solution": "check that water supply valve is fully open and water line is not kinked or frozen",
+        "difficulty": "easy"
+      },
+      {
+        "cause": "faulty ice maker assembly",
+        "solution": "replace ice maker assembly (part PS11752778)",
+        "difficulty": "moderate",
+        "relatedParts": ["PS11752778"]
+      },
+      {
+        "cause": "clogged water filter",
+        "solution": "replace water filter (part PS11747979)",
+        "difficulty": "easy",
+        "relatedParts": ["PS11747979"]
+      },
+      {
+        "cause": "freezer temperature too warm",
+        "solution": "check that freezer is set to 0°F (-18°C) or lower",
+        "difficulty": "easy"
+      }
+    ]
+  },
+  {
+    "appliance": "refrigerator",
+    "issue": "refrigerator not cooling",
+    "symptoms": ["warm refrigerator", "food spoiling", "not cold enough"],
+    "possibleCauses": [
+      {
+        "cause": "dirty condenser coils",
+        "solution": "clean condenser coils with vacuum or coil brush",
+        "difficulty": "easy"
+      },
+      {
+        "cause": "faulty thermostat",
+        "solution": "test and replace thermostat if defective",
+        "difficulty": "moderate"
+      },
+      {
+        "cause": "worn door gasket",
+        "solution": "inspect door gasket for tears or gaps, replace if needed (part PS11755825)",
+        "difficulty": "moderate",
+        "relatedParts": ["PS11755825"]
+      }
+    ]
+  },
+  {
+    "appliance": "refrigerator",
+    "issue": "water dispenser not working",
+    "symptoms": ["no water from dispenser", "slow water flow", "water dispenser stopped"],
+    "possibleCauses": [
+      {
+        "cause": "clogged water filter",
+        "solution": "replace water filter every 6 months (part PS11747979)",
+        "difficulty": "easy",
+        "relatedParts": ["PS11747979"]
+      },
+      {
+        "cause": "frozen water line",
+        "solution": "thaw water line by unplugging refrigerator for 2 hours",
+        "difficulty": "easy"
+      }
+    ]
+  },
+  {
+    "appliance": "dishwasher",
+    "issue": "dishwasher not cleaning dishes",
+    "symptoms": ["dishes still dirty", "poor cleaning performance", "food residue on dishes"],
+    "possibleCauses": [
+      {
+        "cause": "clogged spray arm",
+        "solution": "remove and clean spray arm holes, replace if damaged (part PS11739322)",
+        "difficulty": "easy",
+        "relatedParts": ["PS11739322"]
+      },
+      {
+        "cause": "dirty filter",
+        "solution": "clean or replace dishwasher filter",
+        "difficulty": "easy"
+      },
+      {
+        "cause": "broken upper rack",
+        "solution": "replace upper rack assembly (part PS11722152)",
+        "difficulty": "easy",
+        "relatedParts": ["PS11722152"]
+      }
+    ]
+  },
+  {
+    "appliance": "dishwasher",
+    "issue": "dishwasher not draining",
+    "symptoms": ["water in bottom of dishwasher", "standing water", "won't drain"],
+    "possibleCauses": [
+      {
+        "cause": "clogged drain hose",
+        "solution": "disconnect and clear drain hose obstruction",
+        "difficulty": "moderate"
+      },
+      {
+        "cause": "faulty drain pump",
+        "solution": "test and replace drain pump if defective",
+        "difficulty": "moderate"
+      },
+      {
+        "cause": "clogged filter",
+        "solution": "remove and clean dishwasher filter",
+        "difficulty": "easy"
+      }
+    ]
+  },
+  {
+    "appliance": "dishwasher",
+    "issue": "dishwasher door won't latch",
+    "symptoms": ["door won't close", "door won't stay closed", "latch broken"],
+    "possibleCauses": [
+      {
+        "cause": "broken door latch",
+        "solution": "replace door latch assembly (part PS11757804)",
+        "difficulty": "moderate",
+        "relatedParts": ["PS11757804"]
+      },
+      {
+        "cause": "misaligned door",
+        "solution": "adjust door alignment by loosening mounting screws",
+        "difficulty": "moderate"
+      }
+    ]
+  },
+  {
+    "appliance": "dishwasher",
+    "issue": "dishwasher not starting",
+    "symptoms": ["won't turn on", "no power", "not starting cycle"],
+    "possibleCauses": [
+      {
+        "cause": "door not latching",
+        "solution": "ensure door is fully closed and latch is working (part PS11757804)",
+        "difficulty": "easy",
+        "relatedParts": ["PS11757804"]
+      },
+      {
+        "cause": "control board failure",
+        "solution": "test and replace control board if defective",
+        "difficulty": "difficult"
+      }
+    ]
+  }
+]
